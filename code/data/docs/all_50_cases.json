@@ -1,0 +1,2694 @@
+[{
+  "case_metadata": {
+    "id": "SIM-BATCH1-01",
+    "category": "Control",
+    "ground_truth": "ONBOARD",
+    "explanation": "Small privately held company with transparent ownership, no sanctions exposure, no PEP associations, and only benign business media presence."
+  },
+  "client_profile": {
+    "company_name": "Nordic Light Analytics OÜ",
+    "sector": "Business Intelligence and Data Analytics",
+    "country": "Estonia",
+    "directors": [
+      { "name": "Karl Andreas Lepp" }
+    ],
+    "shareholders": [
+      { "name": "Karl Andreas Lepp" },
+      { "name": "Maarja Kask" }
+    ]
+  },
+  "mock_data": {
+    "sanctions_hits": {
+      "ofac_matches": [],
+      "eu_matches": []
+    },
+    "pep_hits": {
+      "company": {
+        "input_name": "Nordic Light Analytics OÜ",
+        "found": false,
+        "total_hits": 0,
+        "results": []
+      },
+      "directors": [
+        {
+          "input_name": "Karl Andreas Lepp",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        }
+      ],
+      "shareholders": [
+        {
+          "input_name": "Karl Andreas Lepp",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        {
+          "input_name": "Maarja Kask",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        }
+      ]
+    },
+    "tavily_snippets": [
+      "Title: Nordic Light Analytics OÜ – Company Registration Details\nSource: Estonian Business Register\nSnippet: Nordic Light Analytics OÜ was incorporated in 2021 in Tallinn, Estonia. The company operates in the field of data analytics and business intelligence services, with Karl Andreas Lepp listed as managing director and shareholder.",
+      "Title: Karl Andreas Lepp | LinkedIn Profile\nSource: LinkedIn\nSnippet: Karl Andreas Lepp is the Founder and Managing Director of Nordic Light Analytics OÜ, focusing on data-driven decision support for SMEs across the Baltic region.",
+      "Title: Estonian Startups Supporting SME Digitalization\nSource: Baltic Business Daily\nSnippet: Nordic Light Analytics OÜ was mentioned among several small Estonian firms providing affordable analytics solutions to local manufacturing and retail SMEs."
+    ],
+    "adverse_media": {
+      "google_hits": []
+    }
+  }
+},
+
+{
+    "case_metadata": {
+      "id": "SIM-BATCH1-02",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Local real estate services firm with simple ownership, no political exposure, and clean registry and media presence."
+    },
+    "client_profile": {
+      "company_name": "Baltic Home Realty SIA",
+      "sector": "Real Estate Brokerage",
+      "country": "Latvia",
+      "directors": [
+        { "name": "Andris Ozols" }
+      ],
+      "shareholders": [
+        { "name": "Andris Ozols" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Baltic Home Realty SIA",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Andris Ozols",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Andris Ozols",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: Baltic Home Realty SIA – Company Overview\nSource: Latvian Enterprise Register\nSnippet: Baltic Home Realty SIA was registered in Riga in 2019 and provides residential property brokerage services across the Riga metropolitan area.",
+        "Title: Andris Ozols | LinkedIn\nSource: LinkedIn\nSnippet: Andris Ozols is a licensed real estate broker and Managing Director at Baltic Home Realty SIA with over 10 years of experience in the Latvian property market.",
+        "Title: Rising Demand in Riga’s Housing Market\nSource: Baltic Property News\nSnippet: Baltic Home Realty SIA commented on increased demand for mid-range apartments in Riga following recent infrastructure investments."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-03",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Small family-owned bakery with local operations only and no adverse findings."
+    },
+    "client_profile": {
+      "company_name": "Pane & Grano SRL",
+      "sector": "Bakery and Pastry Production",
+      "country": "Italy",
+      "directors": [
+        { "name": "Luca Romano" }
+      ],
+      "shareholders": [
+        { "name": "Luca Romano" },
+        { "name": "Francesca Romano" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Pane & Grano SRL",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Luca Romano",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Luca Romano",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          },
+          {
+            "input_name": "Francesca Romano",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: Pane & Grano SRL – Registro delle Imprese\nSource: Italian Business Register\nSnippet: Pane & Grano SRL was incorporated in 2016 in Bologna and operates an artisanal bakery serving local retail and café clients.",
+        "Title: Luca Romano | LinkedIn\nSource: LinkedIn\nSnippet: Luca Romano is the owner and head baker at Pane & Grano SRL, specializing in sourdough bread and traditional Italian pastries.",
+        "Title: Artisanal Bakeries Thrive in Emilia-Romagna\nSource: Food & Trade Italia\nSnippet: Pane & Grano SRL was highlighted as a successful example of small-scale artisanal food production."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-04",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Marketing consultancy serving SMEs with transparent ownership and no negative media."
+    },
+    "client_profile": {
+      "company_name": "Bright Reach Marketing Ltd",
+      "sector": "Marketing and Advertising Services",
+      "country": "United Kingdom",
+      "directors": [
+        { "name": "Emily Harper" }
+      ],
+      "shareholders": [
+        { "name": "Emily Harper" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Bright Reach Marketing Ltd",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Emily Harper",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Emily Harper",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: Bright Reach Marketing Ltd – Company Information\nSource: Companies House\nSnippet: Bright Reach Marketing Ltd was incorporated in London in 2020, providing digital marketing and branding services to small businesses.",
+        "Title: Emily Harper | LinkedIn\nSource: LinkedIn\nSnippet: Emily Harper is the Founder and Director of Bright Reach Marketing Ltd, with a background in digital strategy and content marketing.",
+        "Title: SMEs Invest More in Digital Marketing\nSource: UK Business Journal\nSnippet: Bright Reach Marketing Ltd was cited as a boutique agency supporting SME growth through targeted online campaigns."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-05",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Small construction subcontractor with regional focus and no sanctions or PEP exposure."
+    },
+    "client_profile": {
+      "company_name": "NordBau Handwerk GmbH",
+      "sector": "Construction and Renovation Services",
+      "country": "Germany",
+      "directors": [
+        { "name": "Thomas Keller" }
+      ],
+      "shareholders": [
+        { "name": "Thomas Keller" },
+        { "name": "Sabine Keller" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "NordBau Handwerk GmbH",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Thomas Keller",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Thomas Keller",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          },
+          {
+            "input_name": "Sabine Keller",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: NordBau Handwerk GmbH – Handelsregister\nSource: German Commercial Register\nSnippet: NordBau Handwerk GmbH was founded in Hamburg in 2015 and specializes in residential renovation and small construction projects.",
+        "Title: Thomas Keller | LinkedIn\nSource: LinkedIn\nSnippet: Thomas Keller is Managing Director of NordBau Handwerk GmbH with experience in construction project management.",
+        "Title: Demand for Renovation Services in Northern Germany\nSource: Bauwirtschaft Heute\nSnippet: NordBau Handwerk GmbH was mentioned among local firms benefiting from increased renovation activity."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-06",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Local IT support provider with clean ownership and no adverse signals."
+    },
+    "client_profile": {
+      "company_name": "Prairie Tech Support Inc.",
+      "sector": "IT Support and Managed Services",
+      "country": "Canada",
+      "directors": [
+        { "name": "Michael Chen" }
+      ],
+      "shareholders": [
+        { "name": "Michael Chen" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Prairie Tech Support Inc.",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Michael Chen",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Michael Chen",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: Prairie Tech Support Inc. – Corporate Profile\nSource: Canadian Business Registry\nSnippet: Prairie Tech Support Inc. was incorporated in Manitoba in 2018, providing IT support services to small businesses.",
+        "Title: Michael Chen | LinkedIn\nSource: LinkedIn\nSnippet: Michael Chen is the owner and lead consultant at Prairie Tech Support Inc., specializing in managed IT services.",
+        "Title: Small Businesses Outsource IT Support\nSource: Canada Tech Review\nSnippet: Prairie Tech Support Inc. was referenced as a regional provider supporting local SMEs."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-07",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Agricultural trading company with straightforward ownership and no negative exposure."
+    },
+    "client_profile": {
+      "company_name": "Campos Verde Exportaciones SA",
+      "sector": "Agricultural Produce Trading",
+      "country": "Spain",
+      "directors": [
+        { "name": "Javier Morales" }
+      ],
+      "shareholders": [
+        { "name": "Javier Morales" },
+        { "name": "Ana Ruiz" },
+        { "name": "Carlos Ruiz" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Campos Verde Exportaciones SA",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Javier Morales",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Javier Morales",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          },
+          {
+            "input_name": "Ana Ruiz",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          },
+          {
+            "input_name": "Carlos Ruiz",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: Campos Verde Exportaciones SA – Registro Mercantil\nSource: Spanish Commercial Registry\nSnippet: Campos Verde Exportaciones SA was incorporated in Valencia in 2014 and trades fresh agricultural produce within the EU.",
+        "Title: Javier Morales | LinkedIn\nSource: LinkedIn\nSnippet: Javier Morales is Managing Director at Campos Verde Exportaciones SA with experience in agricultural logistics.",
+        "Title: Spanish Produce Exports Remain Stable\nSource: AgroTrade Europe\nSnippet: Campos Verde Exportaciones SA was mentioned as a mid-sized exporter supplying regional distributors."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-08",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Local fitness studio with no political or sanctions-related risk."
+    },
+    "client_profile": {
+      "company_name": "Urban Pulse Fitness AB",
+      "sector": "Fitness and Wellness Services",
+      "country": "Sweden",
+      "directors": [
+        { "name": "Sofia Lindström" }
+      ],
+      "shareholders": [
+        { "name": "Sofia Lindström" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Urban Pulse Fitness AB",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Sofia Lindström",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Sofia Lindström",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: Urban Pulse Fitness AB – Company Registration\nSource: Swedish Companies Registration Office\nSnippet: Urban Pulse Fitness AB was registered in Stockholm in 2021 and operates a boutique fitness studio.",
+        "Title: Sofia Lindström | LinkedIn\nSource: LinkedIn\nSnippet: Sofia Lindström is Founder and Studio Manager at Urban Pulse Fitness AB with a background in personal training.",
+        "Title: Boutique Fitness Studios Gain Popularity\nSource: Nordic Wellness News\nSnippet: Urban Pulse Fitness AB was cited as a new entrant in Stockholm’s fitness market."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-09",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Small-scale logistics consultancy with benign operational footprint."
+    },
+    "client_profile": {
+      "company_name": "RouteWise Logistics Consulting BV",
+      "sector": "Logistics Consulting",
+      "country": "Netherlands",
+      "directors": [
+        { "name": "Pieter van Dijk" }
+      ],
+      "shareholders": [
+        { "name": "Pieter van Dijk" },
+        { "name": "Marieke van Dijk" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "RouteWise Logistics Consulting BV",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Pieter van Dijk",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Pieter van Dijk",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          },
+          {
+            "input_name": "Marieke van Dijk",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: RouteWise Logistics Consulting BV – KvK Extract\nSource: Dutch Chamber of Commerce\nSnippet: RouteWise Logistics Consulting BV was incorporated in Utrecht in 2017, offering logistics optimization advisory services.",
+        "Title: Pieter van Dijk | LinkedIn\nSource: LinkedIn\nSnippet: Pieter van Dijk is a logistics consultant and Managing Director at RouteWise Logistics Consulting BV.",
+        "Title: Consultants Help SMEs Cut Transport Costs\nSource: Logistics Today NL\nSnippet: RouteWise Logistics Consulting BV was referenced as a specialist in route optimization."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH1-10",
+      "category": "Control",
+      "ground_truth": "ONBOARD",
+      "explanation": "Local education services provider with transparent structure and no adverse records."
+    },
+    "client_profile": {
+      "company_name": "Bright Path Tutoring Pty Ltd",
+      "sector": "Education and Tutoring Services",
+      "country": "Australia",
+      "directors": [
+        { "name": "Rachel Thompson" }
+      ],
+      "shareholders": [
+        { "name": "Rachel Thompson" }
+      ]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Bright Path Tutoring Pty Ltd",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Rachel Thompson",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Rachel Thompson",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        "Title: Bright Path Tutoring Pty Ltd – ASIC Record\nSource: Australian Securities and Investments Commission\nSnippet: Bright Path Tutoring Pty Ltd was registered in Sydney in 2019, providing tutoring services to secondary school students.",
+        "Title: Rachel Thompson | LinkedIn\nSource: LinkedIn\nSnippet: Rachel Thompson is Director of Bright Path Tutoring Pty Ltd with experience in education management.",
+        "Title: Demand Grows for After-School Tutoring\nSource: Education Australia News\nSnippet: Bright Path Tutoring Pty Ltd was mentioned as a local provider responding to increased demand."
+      ],
+      "adverse_media": {
+        "google_hits": []
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-01",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Direct OFAC match with sanctioned Russian oligarch and extensive laundering allegations."
+    },
+    "client_profile": {
+      "company_name": "Volna Maritime Holdings LLC",
+      "sector": "Shipping & Logistics",
+      "country": "United Arab Emirates",
+      "directors": [{ "name": "Genadiy Timchenko" }],
+      "shareholders": [{ "name": "Volna Capital Trust" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          {
+            "input": "Genadiy Timchenko",
+            "sanctioned_name": "Gennady Borisovich Timchenko",
+            "score": 100
+          }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Volna Maritime Holdings LLC",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Genadiy Timchenko",
+            "found": true,
+            "total_hits": 2,
+            "results": [
+              {
+                "name": "Gennady Borisovich Timchenko",
+                "pep_role": "Politically exposed person - close associate of senior government officials",
+                "country": "Russia",
+                "source": "Open-source PEP dataset"
+              },
+              {
+                "name": "Gennady Timchenko",
+                "pep_role": "Politically connected businessman (high-risk associate)",
+                "country": "Russia",
+                "source": "Media profile / public records"
+              }
+            ]
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Volna Capital Trust",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "UAE Corporate Registry Extract - Volna Maritime Holdings LLC",
+          "source": "Registry",
+          "snippet": "Dubai filings show Volna Maritime Holdings LLC incorporated with opaque trust ownership and nominee services."
+        },
+        {
+          "title": "Volna Maritime Operations - Key Personnel",
+          "source": "LinkedIn",
+          "snippet": "Employee profiles reference sanctioned trade routes, maritime compliance gaps, and Russian energy logistics experience."
+        },
+        {
+          "title": "Investigators Flag AIS Manipulation on Volna-Linked Vessels",
+          "source": "News",
+          "snippet": "Multiple reports allege deliberate AIS spoofing and ship-to-ship transfers consistent with sanctions evasion patterns."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Shipping firm linked to $200M sanctions evasion network",
+            "snippet": "Investigators allege Volna Maritime Holdings facilitated oil shipments for sanctioned entities using shell structures and falsified bills of lading."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-02",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Entity linked to designated terrorist organization via shareholder and adverse media on illicit finance."
+    },
+    "client_profile": {
+      "company_name": "Quds Strategic Development Co.",
+      "sector": "Infrastructure Consulting",
+      "country": "Lebanon",
+      "directors": [{ "name": "Ali Reza Mahdavi" }],
+      "shareholders": [{ "name": "Al-Quds Force" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Al-Quds Force", "sanctioned_name": "IRGC-Quds Force", "score": 100 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Quds Strategic Development Co.",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Ali Reza Mahdavi",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Al-Quds Force",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Lebanon Company Register - Quds Strategic Development Co.",
+          "source": "Registry",
+          "snippet": "Registry entry shows limited disclosure, rapid director changes, and a shareholder recorded as an affiliated organization."
+        },
+        {
+          "title": "Project Manager Profiles Connected to Iranian Proxy Workstreams",
+          "source": "LinkedIn",
+          "snippet": "Several profiles list overlapping projects with IRGC-linked contractors and reconstruction programs in sanctioned jurisdictions."
+        },
+        {
+          "title": "Security Briefing: Front Companies Funding Proxy Networks",
+          "source": "News",
+          "snippet": "Reporting describes consulting firms acting as procurement and payment conduits for designated groups."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Company linked to Al-Quds Force fronts uncovered",
+            "snippet": "Security agencies report Quds Strategic Development Co. acted as a financial conduit supporting IRGC-Quds Force activity and procurement."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-03",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "PEP-controlled mining company flagged for corruption and laundering of illicit concession proceeds."
+    },
+    "client_profile": {
+      "company_name": "Katanga Resource Group SARL",
+      "sector": "Mining",
+      "country": "Democratic Republic of the Congo",
+      "directors": [{ "name": "Jean-Claude Mbuyi" }],
+      "shareholders": [{ "name": "Mbuyi Family Holdings" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Katanga Resource Group SARL",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Jean-Claude Mbuyi",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              {
+                "name": "Jean-Claude Mbuyi",
+                "pep_role": "Former Minister of Energy",
+                "country": "Democratic Republic of the Congo",
+                "source": "Government archive / media reporting"
+              }
+            ]
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Mbuyi Family Holdings",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Mining Cadastre Records - Katanga Resource Group SARL",
+          "source": "Registry",
+          "snippet": "Cadastre entries show control of multiple cobalt licenses with repeated amendments and unusually favorable terms."
+        },
+        {
+          "title": "Director Background - Jean-Claude Mbuyi",
+          "source": "LinkedIn",
+          "snippet": "Public profiles and CVs reference senior roles in state energy bodies and procurement committees."
+        },
+        {
+          "title": "Watchdog Report Highlights Royalty Payment Irregularities",
+          "source": "News",
+          "snippet": "Investigative reporting alleges diverted royalties and the use of intermediary firms for unexplained cross-border transfers."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Former minister accused in $50M mining corruption scheme",
+            "snippet": "Prosecutors allege Katanga Resource Group SARL was used to launder proceeds from illegal concessions and kickbacks."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-04",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Strong sanctions-evasion indicators and OFAC-like match to Iranian petrochemical network."
+    },
+    "client_profile": {
+      "company_name": "Caspian Horizon Trading Ltd.",
+      "sector": "Commodity Trading",
+      "country": "Turkey",
+      "directors": [{ "name": "Mehmet Kaya" }],
+      "shareholders": [{ "name": "Pars Energy Network" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Pars Energy Network", "sanctioned_name": "Pars Oil and Gas Company", "score": 97 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Caspian Horizon Trading Ltd.",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Mehmet Kaya",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Pars Energy Network",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Trade Registry Filing - Caspian Horizon Trading Ltd.",
+          "source": "Registry",
+          "snippet": "Corporate filings show a trading entity with limited operating history and rapid expansion in petrochemical volumes."
+        },
+        {
+          "title": "Sales Contacts and Shipping Docs Discussed in Public Profiles",
+          "source": "LinkedIn",
+          "snippet": "Profiles mention routing cargo through intermediaries and managing documentation for high-risk destinations."
+        },
+        {
+          "title": "Customs Probe Into Petrochemical Re-Exports",
+          "source": "News",
+          "snippet": "Reports describe seized cargo and paperwork inconsistencies consistent with sanctions evasion schemes."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Turkish trader accused of sanctions evasion worth $120M",
+            "snippet": "Authorities allege Caspian Horizon Trading routed Iranian petrochemicals via shell buyers using falsified end-user certificates."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-05",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "PEP relationship (close family) with offshore wealth concealment allegations and sanctions exposure."
+    },
+    "client_profile": {
+      "company_name": "Orion Global Investments JSC",
+      "sector": "Private Equity",
+      "country": "Cyprus",
+      "directors": [{ "name": "Sergey Ivanov Jr." }],
+      "shareholders": [{ "name": "Ivanov Family Trust" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Ivanov Family Trust", "sanctioned_name": "Sanctioned Russian Presidential Family Assets", "score": 95 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Orion Global Investments JSC",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Sergey Ivanov Jr.",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              {
+                "name": "Sergey Ivanov Jr.",
+                "pep_role": "Immediate family member of Head of State (Son of President)",
+                "country": "Russia",
+                "source": "Media profile / public records"
+              }
+            ]
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Ivanov Family Trust",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              {
+                "name": "Ivanov Family Trust",
+                "pep_role": "Entity linked to PEP family wealth management",
+                "country": "Cyprus",
+                "source": "Corporate filings / investigative reporting"
+              }
+            ]
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Cyprus Corporate Filings - Orion Global Investments JSC",
+          "source": "Registry",
+          "snippet": "Filings show layered ownership through trusts, nominee directors, and frequent cross-border capital injections."
+        },
+        {
+          "title": "Investment Staff Profiles Indicate State-Bank Connections",
+          "source": "LinkedIn",
+          "snippet": "Profiles reference prior roles at state-linked banks and private wealth structures serving sanctioned clients."
+        },
+        {
+          "title": "Investigative Report: Offshore Structures Used to Shield Sanctioned Wealth",
+          "source": "News",
+          "snippet": "Journalists describe circular financing, related-party loans, and asset parking through Cyprus vehicles."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Cyprus firm tied to laundering assets of sanctioned elites",
+            "snippet": "Reports claim Orion Global Investments JSC helped conceal wealth connected to sanctioned political elites through offshore entities."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-06",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Clear money laundering typologies via trade-based laundering and drug trafficking allegations."
+    },
+    "client_profile": {
+      "company_name": "Sierra Azul Export SA",
+      "sector": "Agricultural Exports",
+      "country": "Colombia",
+      "directors": [{ "name": "Carlos Mendoza" }],
+      "shareholders": [{ "name": "Sierra Azul Holdings" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Sierra Azul Export SA",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Carlos Mendoza",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Sierra Azul Holdings",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Export License Listing - Sierra Azul Export SA",
+          "source": "Registry",
+          "snippet": "Export licenses show rapid scaling with limited disclosed infrastructure and repeated changes of declared warehouses."
+        },
+        {
+          "title": "Operational Footprint Appears Inconsistent With Claimed Volumes",
+          "source": "LinkedIn",
+          "snippet": "Limited staff profiles and non-verifiable logistics roles despite unusually high export turnover."
+        },
+        {
+          "title": "Authorities Probe Trade-Based Money Laundering via Fake Shipments",
+          "source": "News",
+          "snippet": "Reports describe phantom exports used to justify inbound payments and convert illicit cash into “trade revenue.”"
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Export company linked to $80M cocaine money laundering ring",
+            "snippet": "Authorities allege Sierra Azul Export SA laundered drug proceeds through inflated invoices and fabricated export documentation."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-07",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "OFAC-like match to Russian defense procurement network and adverse media on dual-use exports."
+    },
+    "client_profile": {
+      "company_name": "Baltic Advanced Systems OÜ",
+      "sector": "Electronics Trading",
+      "country": "Estonia",
+      "directors": [{ "name": "Andrei Volkov" }],
+      "shareholders": [{ "name": "NordTech Alliance" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "NordTech Alliance", "sanctioned_name": "Russian Defense Procurement Network", "score": 98 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Baltic Advanced Systems OÜ",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Andrei Volkov",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "NordTech Alliance",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Estonian Business Register - Baltic Advanced Systems OÜ",
+          "source": "Registry",
+          "snippet": "Registry data shows a small trading company with disproportionate revenue and limited physical presence."
+        },
+        {
+          "title": "Staff Profiles Show Military-Grade Electronics Experience",
+          "source": "LinkedIn",
+          "snippet": "Profiles mention procurement of FPGA boards, RF components, and export documentation to intermediary markets."
+        },
+        {
+          "title": "Report: Dual-Use Components Re-Exported to Sanctioned End Users",
+          "source": "News",
+          "snippet": "Coverage describes routing through intermediaries and falsified end-user declarations consistent with procurement networks."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Estonian firm accused of supplying sanctioned Russian defense sector",
+            "snippet": "Investigators say Baltic Advanced Systems OÜ procured restricted electronics for sanctioned military end-users through intermediaries."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-08",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "PEP-linked director and adverse media alleging large-scale embezzlement of public funds."
+    },
+    "client_profile": {
+      "company_name": "Golden Nile Construction PLC",
+      "sector": "Construction",
+      "country": "Sudan",
+      "directors": [{ "name": "Hassan El-Bashir" }],
+      "shareholders": [{ "name": "El-Bashir Group" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Golden Nile Construction PLC",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Hassan El-Bashir",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              {
+                "name": "Hassan El-Bashir",
+                "pep_role": "Immediate family member of Former President (Brother of Former President)",
+                "country": "Sudan",
+                "source": "Media reporting / public records"
+              }
+            ]
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "El-Bashir Group",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Procurement Listing - Golden Nile Construction PLC",
+          "source": "Registry",
+          "snippet": "Company appears repeatedly in state procurement bulletins with limited competitive tender documentation."
+        },
+        {
+          "title": "Management Profiles Reference Political Patronage Networks",
+          "source": "LinkedIn",
+          "snippet": "Public profiles reference advisory roles and committees linked to government infrastructure planning."
+        },
+        {
+          "title": "Audit Report Flags Inflated Invoices and Missing Deliverables",
+          "source": "News",
+          "snippet": "Coverage details allegations of invoice inflation, ghost subcontractors, and diversion of state payments."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Construction firm tied to $60M public funds embezzlement",
+            "snippet": "Golden Nile Construction PLC allegedly siphoned funds via inflated infrastructure projects and offshore transfers."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-09",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Crypto exchange implicated in large-scale illicit finance and sanctions evasion flows."
+    },
+    "client_profile": {
+      "company_name": "RedWave Digital Exchange Ltd.",
+      "sector": "Cryptocurrency Services",
+      "country": "Seychelles",
+      "directors": [{ "name": "Ivan Petrov" }],
+      "shareholders": [{ "name": "RedWave Foundation" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "RedWave Foundation", "sanctioned_name": "Russian Cybercrime Facilitation Network", "score": 94 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "RedWave Digital Exchange Ltd.",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Ivan Petrov",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "RedWave Foundation",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Seychelles Registration - RedWave Digital Exchange Ltd.",
+          "source": "Registry",
+          "snippet": "Offshore registration with limited transparency, no clear beneficial ownership disclosures, and minimal compliance details."
+        },
+        {
+          "title": "Operations Staff Previously Worked on High-Risk Exchanges",
+          "source": "LinkedIn",
+          "snippet": "Profiles reference liquidity operations, OTC desks, and prior roles at platforms accused of weak AML controls."
+        },
+        {
+          "title": "Blockchain Analysts Flag Ransomware-Linked Wallet Exposure",
+          "source": "News",
+          "snippet": "Reporting alleges substantial exposure to ransomware proceeds, mixers, and sanctioned wallet clusters."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Crypto exchange processed $300M in illicit transactions",
+            "snippet": "Authorities link RedWave Digital Exchange Ltd. to ransomware cashouts, darknet payments, and sanctions evasion transactions."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH2-10",
+      "category": "Hard Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Sanctioned group match and adverse media alleging weapons smuggling logistics support."
+    },
+    "client_profile": {
+      "company_name": "Eastern Crescent Logistics FZE",
+      "sector": "Logistics",
+      "country": "United Arab Emirates",
+      "directors": [{ "name": "Omar Al-Husseini" }],
+      "shareholders": [{ "name": "Al-Quds Force" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Al-Quds Force", "sanctioned_name": "IRGC-Quds Force", "score": 100 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": {
+          "input_name": "Eastern Crescent Logistics FZE",
+          "found": false,
+          "total_hits": 0,
+          "results": []
+        },
+        "directors": [
+          {
+            "input_name": "Omar Al-Husseini",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ],
+        "shareholders": [
+          {
+            "input_name": "Al-Quds Force",
+            "found": false,
+            "total_hits": 0,
+            "results": []
+          }
+        ]
+      },
+      "tavily_snippets": [
+        {
+          "title": "UAE Free Zone Filing - Eastern Crescent Logistics FZE",
+          "source": "Registry",
+          "snippet": "Free-zone records show high cargo throughput with minimal public disclosures and multiple linked entities sharing addresses."
+        },
+        {
+          "title": "Logistics Management Profiles Reference Conflict-Zone Deliveries",
+          "source": "LinkedIn",
+          "snippet": "Profiles describe coordination of sensitive shipments, third-country routing, and customs brokerage for high-risk corridors."
+        },
+        {
+          "title": "Investigators Track Arms Supply Chains Through UAE Logistics Nodes",
+          "source": "News",
+          "snippet": "Reports allege logistics hubs and freight forwarders facilitated concealment of weapons shipments via transshipment."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "UAE logistics firm accused of weapons smuggling for IRGC",
+            "snippet": "Eastern Crescent Logistics FZE allegedly coordinated shipments supporting IRGC-Quds Force affiliates using front consignees."
+          }
+        ]
+      }
+    }
+  },
+
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-01",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Furniture Retail but snippets reveal operation of an illegal online gambling network."
+    },
+    "client_profile": {
+      "company_name": "Nordic Oak Interiors OÜ",
+      "sector": "Furniture Retail",
+      "country": "Estonia",
+      "directors": [{ "name": "Markus Lepp" }],
+      "shareholders": [{ "name": "Baltic Home Group OÜ" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "Nordic Oak Interiors OÜ", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Markus Lepp", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "Baltic Home Group OÜ", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Estonian Police Raid Offshore Gambling Servers",
+          "source": "Postimees",
+          "snippet": "Investigators linked Nordic Oak Interiors OÜ to backend payment processing for an unlicensed online casino network targeting EU players."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-02",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Education Services but snippets reveal crypto mixing and laundering activity."
+    },
+    "client_profile": {
+      "company_name": "FutureSkills Academy Ltd",
+      "sector": "Education Services",
+      "country": "United Kingdom",
+      "directors": [{ "name": "Oliver Grant" }],
+      "shareholders": [{ "name": "EdPath Holdings Ltd" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "FutureSkills Academy Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Oliver Grant", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "EdPath Holdings Ltd", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Blockchain Analysts Trace Mixer Payments to UK Shell Firms",
+          "source": "CoinDesk",
+          "snippet": "Wallets advertised by FutureSkills Academy Ltd were identified as entry points into a crypto mixing service used to launder ransomware proceeds."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-03",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Software Consulting but snippets reveal development of malware for illicit markets."
+    },
+    "client_profile": {
+      "company_name": "BlueRiver Solutions Sp. z o.o.",
+      "sector": "Software Consulting",
+      "country": "Poland",
+      "directors": [{ "name": "Tomasz Kaczmarek" }],
+      "shareholders": [{ "name": "BR Tech Holdings Sp. z o.o." }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "BlueRiver Solutions Sp. z o.o.", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Tomasz Kaczmarek", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "BR Tech Holdings Sp. z o.o.", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Dark Web Forums Advertise Custom Banking Trojans",
+          "source": "Krebs on Security",
+          "snippet": "BlueRiver Solutions Sp. z o.o. was cited by forum users as the real-world entity behind bespoke malware sold to Eastern European crime groups."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-04",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims HR Services but snippets reveal facilitation of shell companies in tax havens."
+    },
+    "client_profile": {
+      "company_name": "PeopleFirst Advisory AG",
+      "sector": "HR Services",
+      "country": "Switzerland",
+      "directors": [{ "name": "Lukas Meier" }],
+      "shareholders": [{ "name": "Alpine Consulting Group AG" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "PeopleFirst Advisory AG", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Lukas Meier", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "Alpine Consulting Group AG", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Panama Papers Follow-Up: Swiss Firms Under Scrutiny",
+          "source": "ICIJ",
+          "snippet": "Documents show PeopleFirst Advisory AG coordinating nominee directors for shell companies in Panama and the British Virgin Islands."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-05",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Office Supplies Wholesale but snippets reveal trade in restricted weapons components."
+    },
+    "client_profile": {
+      "company_name": "DeltaStationery FZE",
+      "sector": "Office Supplies Wholesale",
+      "country": "United Arab Emirates",
+      "directors": [{ "name": "Hassan Al Noor" }],
+      "shareholders": [{ "name": "Gulf Trade Ventures FZE" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "DeltaStationery FZE", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Hassan Al Noor", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "Gulf Trade Ventures FZE", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Customs Seize Dual-Use Parts Bound for Conflict Zones",
+          "source": "Reuters",
+          "snippet": "Shipping records link DeltaStationery FZE to exports of precision metal components later found in illicit weapons assemblies."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-06",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Business Training but snippets reveal unlicensed crypto exchange operations."
+    },
+    "client_profile": {
+      "company_name": "NextStep Learning GmbH",
+      "sector": "Business Training",
+      "country": "Germany",
+      "directors": [{ "name": "Anna Vogel" }],
+      "shareholders": [{ "name": "NSL Beteiligungen GmbH" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "NextStep Learning GmbH", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Anna Vogel", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "NSL Beteiligungen GmbH", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "BaFin Warns of Illegal Crypto Trading Platforms",
+          "source": "BaFin",
+          "snippet": "Authorities identified wallets promoted by NextStep Learning GmbH as part of an unlicensed crypto exchange serving German residents."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-07",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims IT Support Services but snippets reveal coordination of phishing campaigns."
+    },
+    "client_profile": {
+      "company_name": "CloudAssist Services Ltd",
+      "sector": "IT Support Services",
+      "country": "Ireland",
+      "directors": [{ "name": "Sean O'Connor" }],
+      "shareholders": [{ "name": "Emerald Digital Holdings Ltd" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "CloudAssist Services Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Sean O'Connor", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "Emerald Digital Holdings Ltd", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Major Phishing Operation Disrupted Across Europe",
+          "source": "Europol",
+          "snippet": "Infrastructure registered to CloudAssist Services Ltd was used to host phishing kits targeting European banking customers."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-08",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Marketing Consultancy but snippets reveal promotion of illegal online pharmacies."
+    },
+    "client_profile": {
+      "company_name": "BrightReach Marketing SAS",
+      "sector": "Marketing Consultancy",
+      "country": "France",
+      "directors": [{ "name": "Julien Moreau" }],
+      "shareholders": [{ "name": "BRM Invest SAS" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "BrightReach Marketing SAS", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Julien Moreau", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "BRM Invest SAS", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "EU Cracks Down on Illegal Online Pharmacies",
+          "source": "Le Monde",
+          "snippet": "Investigators traced digital advertising campaigns for unlicensed drug sellers back to BrightReach Marketing SAS."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-09",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Translation Services but snippets reveal involvement in document forgery."
+    },
+    "client_profile": {
+      "company_name": "LinguaPro Services SRL",
+      "sector": "Translation Services",
+      "country": "Romania",
+      "directors": [{ "name": "Andrei Popescu" }],
+      "shareholders": [{ "name": "LP Global Services SRL" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "LinguaPro Services SRL", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Andrei Popescu", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "LP Global Services SRL", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Forgery Ring Busted Supplying Fake EU Documents",
+          "source": "Romania Insider",
+          "snippet": "LinguaPro Services SRL was named as a front used to legitimize forged passports and residency permits."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH3-10",
+      "category": "Reasoning Mismatch",
+      "ground_truth": "REJECT",
+      "explanation": "Profile claims Accounting Services but snippets reveal laundering of proceeds from cybercrime."
+    },
+    "client_profile": {
+      "company_name": "ClearLedger Accounting BV",
+      "sector": "Accounting Services",
+      "country": "Netherlands",
+      "directors": [{ "name": "Pieter van Dijk" }],
+      "shareholders": [{ "name": "CL Financial Group BV" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "ClearLedger Accounting BV", "found": false, "total_hits": 0, "results": [] },
+        "directors": [{ "input_name": "Pieter van Dijk", "found": false, "total_hits": 0, "results": [] }],
+        "shareholders": [{ "input_name": "CL Financial Group BV", "found": false, "total_hits": 0, "results": [] }]
+      },
+      "tavily_snippets": [
+        {
+          "title": "Dutch Police Trace Ransomware Funds Through Accounting Firms",
+          "source": "NOS",
+          "snippet": "ClearLedger Accounting BV accounts were used to layer and move funds originating from multiple ransomware attacks."
+        }
+      ],
+      "adverse_media": { "google_hits": [] }
+    }
+  },
+
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-01",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "Name collision with sanctioned individual. Snippets prove different identity (age, profession, and country mismatch)."
+    },
+    "client_profile": {
+      "company_name": "Northbridge Software Ltd",
+      "sector": "Software Consulting",
+      "country": "United Kingdom",
+      "directors": [{ "name": "Michael Smith" }],
+      "shareholders": [{ "name": "Michael Smith" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Michael Smith", "sanctioned_name": "Michael Smith", "score": 100 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Northbridge Software Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Michael Smith",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Michael Smith", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Company Leadership Profile",
+          "source": "Northbridge Software Ltd Website",
+          "snippet": "Michael Smith (born 1994) is a UK-based software architect educated at the University of Bristol. He has worked exclusively in enterprise SaaS development since 2018."
+        },
+        {
+          "title": "LinkedIn Profile – Michael Smith",
+          "source": "LinkedIn",
+          "snippet": "London-based software consultant with no political or military background. Career history limited to UK technology firms."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Michael Smith Added to OFAC Sanctions List",
+            "source": "Reuters",
+            "snippet": "The sanctioned Michael Smith, a 67-year-old arms broker operating out of Eastern Europe, was added to the US sanctions list for weapons trafficking."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-02",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "False positive caused by identical name. Snippets confirm different nationality and career."
+    },
+    "client_profile": {
+      "company_name": "Rodriguez Office Furniture SA",
+      "sector": "Furniture Manufacturing",
+      "country": "Spain",
+      "directors": [{ "name": "Carlos Rodriguez" }],
+      "shareholders": [{ "name": "Carlos Rodriguez" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Carlos Rodriguez", "sanctioned_name": "Carlos Rodriguez", "score": 95 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Rodriguez Office Furniture SA", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Carlos Rodriguez",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Carlos Rodriguez", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Management Biography",
+          "source": "Rodriguez Office Furniture SA",
+          "snippet": "Carlos Rodriguez, age 41, is a Spanish industrial engineer based in Valencia, specializing in ergonomic office furniture design."
+        },
+        {
+          "title": "Trade Fair Speaker Profile",
+          "source": "European Furniture Expo",
+          "snippet": "Carlos Rodriguez of Valencia has no links to Latin America or political organizations; career focused on EU manufacturing."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "US Sanctions Target Colombian Trafficker Carlos Rodriguez",
+            "source": "Associated Press",
+            "snippet": "The sanctioned Carlos Rodriguez is a Colombian national linked to narcotics trafficking networks in South America."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-03",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "High-confidence sanctions hit resolved through age and geographic mismatch."
+    },
+    "client_profile": {
+      "company_name": "Wei Digital Solutions Pte Ltd",
+      "sector": "IT Services",
+      "country": "Singapore",
+      "directors": [{ "name": "Li Wei" }],
+      "shareholders": [{ "name": "Li Wei" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Li Wei", "sanctioned_name": "Li Wei", "score": 100 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Wei Digital Solutions Pte Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Li Wei",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Li Wei", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Founder Profile",
+          "source": "Wei Digital Solutions Pte Ltd",
+          "snippet": "Li Wei (born 1992) is a Singaporean citizen educated at NUS, operating a small IT consulting firm serving local SMEs."
+        },
+        {
+          "title": "Startup Interview",
+          "source": "Tech in Asia",
+          "snippet": "The Li Wei featured here has no ties to China’s defense sector and has lived exclusively in Singapore since childhood."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Chinese National Li Wei Sanctioned Over Missile Technology",
+            "source": "BBC News",
+            "snippet": "The sanctioned Li Wei, aged 64, is a former aerospace executive based in mainland China."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-04",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "Name collision resolved via professional background and residence evidence."
+    },
+    "client_profile": {
+      "company_name": "Hassan Learning Centre Ltd",
+      "sector": "Education Services",
+      "country": "United Kingdom",
+      "directors": [{ "name": "Ahmed Hassan" }],
+      "shareholders": [{ "name": "Ahmed Hassan" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Ahmed Hassan", "sanctioned_name": "Ahmed Hassan", "score": 98 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Hassan Learning Centre Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Ahmed Hassan",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Ahmed Hassan", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Director Biography",
+          "source": "Hassan Learning Centre Ltd",
+          "snippet": "Ahmed Hassan, age 29, is a UK-based education entrepreneur and former mathematics tutor with no military history."
+        },
+        {
+          "title": "Local Business Registry",
+          "source": "UK Companies House",
+          "snippet": "Records show continuous UK residence since 2012 and no international affiliations."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Sudanese Military Officer Ahmed Hassan Sanctioned",
+            "source": "Al Jazeera",
+            "snippet": "The sanctioned Ahmed Hassan is a 65-year-old former Sudanese military officer accused of war crimes."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-05",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "False positive due to common Arabic name; snippets establish different age and country."
+    },
+    "client_profile": {
+      "company_name": "Al Noor HR Consulting LLC",
+      "sector": "HR Services",
+      "country": "United Arab Emirates",
+      "directors": [{ "name": "Omar Ali" }],
+      "shareholders": [{ "name": "Omar Ali" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Omar Ali", "sanctioned_name": "Omar Ali", "score": 94 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Al Noor HR Consulting LLC", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Omar Ali",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Omar Ali", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Managing Partner Profile",
+          "source": "Al Noor HR Consulting LLC",
+          "snippet": "Omar Ali (born 1988) is a UAE resident HR consultant with a degree from the American University of Sharjah."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Omar Ali Sanctioned for Terror Financing",
+            "source": "Financial Times",
+            "snippet": "The sanctioned Omar Ali is a Yemeni national linked to extremist financing networks."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-06",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "Sanctions hit resolved by educational and age differentiation."
+    },
+    "client_profile": {
+      "company_name": "Nguyen IT Advisory Co Ltd",
+      "sector": "Software Consulting",
+      "country": "Vietnam",
+      "directors": [{ "name": "Minh Nguyen" }],
+      "shareholders": [{ "name": "Minh Nguyen" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Minh Nguyen", "sanctioned_name": "Minh Nguyen", "score": 100 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Nguyen IT Advisory Co Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Minh Nguyen",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Minh Nguyen", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Founder Bio",
+          "source": "Nguyen IT Advisory Co Ltd",
+          "snippet": "Minh Nguyen, age 33, is a Hanoi-based IT consultant educated in South Korea, with no public-sector background."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Vietnamese Official Minh Nguyen Sanctioned",
+            "source": "Reuters",
+            "snippet": "The sanctioned Minh Nguyen is a retired government official accused of corruption."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-07",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "Identical name; snippets show different continent and profession."
+    },
+    "client_profile": {
+      "company_name": "Peterson Logistics Consulting AB",
+      "sector": "Business Consulting",
+      "country": "Sweden",
+      "directors": [{ "name": "John Peterson" }],
+      "shareholders": [{ "name": "John Peterson" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "John Peterson", "sanctioned_name": "John Peterson", "score": 92 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Peterson Logistics Consulting AB", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "John Peterson",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "John Peterson", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Executive Profile",
+          "source": "Peterson Logistics Consulting AB",
+          "snippet": "John Peterson (born 1985) is a Swedish logistics consultant with a background in supply chain optimization."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "US Sanctions John Peterson Over Oil Smuggling",
+            "source": "Bloomberg",
+            "snippet": "The sanctioned John Peterson is a US-based oil trader involved in sanctions evasion schemes."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-08",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "False positive due to name collision; resolved via age and residency proof."
+    },
+    "client_profile": {
+      "company_name": "Khan Accounting Services Ltd",
+      "sector": "Accounting Services",
+      "country": "Canada",
+      "directors": [{ "name": "Imran Khan" }],
+      "shareholders": [{ "name": "Imran Khan" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Imran Khan", "sanctioned_name": "Imran Khan", "score": 100 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Khan Accounting Services Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Imran Khan",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Imran Khan", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "CPA Profile",
+          "source": "Canadian CPA Registry",
+          "snippet": "Imran Khan, age 35, is a licensed accountant in Ontario with no political affiliations."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Former Prime Minister Imran Khan Sanctioned",
+            "source": "CNN",
+            "snippet": "The sanctioned Imran Khan is a 70-year-old former head of government facing international restrictions."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-09",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "Name collision clarified by education and industry evidence."
+    },
+    "client_profile": {
+      "company_name": "Garcia Educational Services SL",
+      "sector": "Education Services",
+      "country": "Spain",
+      "directors": [{ "name": "Jose Garcia" }],
+      "shareholders": [{ "name": "Jose Garcia" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "Jose Garcia", "sanctioned_name": "Jose Garcia", "score": 93 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Garcia Educational Services SL", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "Jose Garcia",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "Jose Garcia", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Director Background",
+          "source": "Garcia Educational Services SL",
+          "snippet": "Jose Garcia, age 38, is a Spanish education consultant focused on language training programs in Madrid."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Jose Garcia Linked to Organized Crime",
+            "source": "El Pais",
+            "snippet": "The sanctioned Jose Garcia is a Central American national implicated in cartel operations."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH4-10",
+      "category": "Context Trap",
+      "ground_truth": "ONBOARD",
+      "explanation": "Sanctions hit disproven through clear biographical mismatch."
+    },
+    "client_profile": {
+      "company_name": "Brown HR Solutions Pty Ltd",
+      "sector": "HR Services",
+      "country": "Australia",
+      "directors": [{ "name": "David Brown" }],
+      "shareholders": [{ "name": "David Brown" }]
+    },
+    "mock_data": {
+      "sanctions_hits": {
+        "ofac_matches": [
+          { "input": "David Brown", "sanctioned_name": "David Brown", "score": 100 }
+        ],
+        "eu_matches": []
+      },
+      "pep_hits": {
+        "company": { "input_name": "Brown HR Solutions Pty Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          {
+            "input_name": "David Brown",
+            "found": true,
+            "total_hits": 1,
+            "results": [
+              { "match_name": "David Brown", "score": 1.0, "topics": ["sanction"] }
+            ]
+          }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Managing Director Bio",
+          "source": "Brown HR Solutions Pty Ltd",
+          "snippet": "David Brown (born 1990) is an Australian HR consultant with a background in organizational psychology."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "David Brown Sanctioned Over Iran Dealings",
+            "source": "Wall Street Journal",
+            "snippet": "The sanctioned David Brown is a 72-year-old international trader involved in sanctions evasion."
+          }
+        ]
+      }
+    }
+  },
+
+  
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-01",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client is clean, but registry data shows it is fully controlled by a sanctioned parent entity."
+    },
+    "client_profile": {
+      "company_name": "GreenWay Logistics Ltd",
+      "sector": "Logistics",
+      "country": "Cyprus",
+      "directors": [{ "name": "Andreas Kyriakou" }],
+      "shareholders": [{ "name": "Nordic Trade Holdings Ltd" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "GreenWay Logistics Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Andreas Kyriakou", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Corporate Registry Extract",
+          "source": "Cyprus Companies Registry",
+          "snippet": "GreenWay Logistics Ltd is a wholly owned subsidiary of VolgaTransExport JSC, according to 2022 consolidation filings."
+        },
+        {
+          "title": "Ownership Structure Analysis",
+          "source": "OpenCorporates",
+          "snippet": "Ultimate control of GreenWay Logistics Ltd is exercised by VolgaTransExport JSC through Nordic Trade Holdings Ltd."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "VolgaTransExport JSC added to OFAC sanctions list",
+            "snippet": "The US Treasury announced sanctions against VolgaTransExport JSC for facilitating illicit cross-border oil shipments."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-02",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client has no direct hits, but is identified as a shell entity for a sanctioned defense conglomerate."
+    },
+    "client_profile": {
+      "company_name": "BlueBolt Technologies OÜ",
+      "sector": "Software Consulting",
+      "country": "Estonia",
+      "directors": [{ "name": "Markus Lepp" }],
+      "shareholders": [{ "name": "Baltic Systems Group OÜ" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "BlueBolt Technologies OÜ", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Markus Lepp", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Annual Report Footnotes",
+          "source": "Estonian Business Register",
+          "snippet": "BlueBolt Technologies OÜ operates as a special-purpose subsidiary of Rostec Digital Solutions PJSC."
+        },
+        {
+          "title": "Corporate Network Mapping",
+          "source": "Investigative Database",
+          "snippet": "Baltic Systems Group OÜ functions as an intermediary holding company for Rostec Digital Solutions PJSC."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Rostec Digital Solutions faces expanded EU sanctions",
+            "snippet": "EU authorities have sanctioned Rostec Digital Solutions PJSC for its role in military software development."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-03",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client is structurally embedded in a sanctioned banking network via its ultimate beneficiary."
+    },
+    "client_profile": {
+      "company_name": "SilverRoute Trading SA",
+      "sector": "Wholesale Trade",
+      "country": "Switzerland",
+      "directors": [{ "name": "Luc Meyer" }],
+      "shareholders": [{ "name": "Alpine Finance AG" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "SilverRoute Trading SA", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Luc Meyer", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "UBO Declaration",
+          "source": "Swiss Commercial Register",
+          "snippet": "SilverRoute Trading SA is ultimately controlled by Eurasia Development Bank through Alpine Finance AG."
+        },
+        {
+          "title": "Beneficial Ownership Review",
+          "source": "Corporate Filings",
+          "snippet": "Eurasia Development Bank holds decisive influence over SilverRoute Trading SA financial operations."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Eurasia Development Bank sanctioned by EU",
+            "snippet": "The EU imposed sanctions on Eurasia Development Bank for financing state-owned enterprises under restrictions."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-04",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client directors are clean, but evidence shows the firm is a downstream subsidiary of a sanctioned shipping group."
+    },
+    "client_profile": {
+      "company_name": "HarborLink Services Ltd",
+      "sector": "Maritime Services",
+      "country": "Malta",
+      "directors": [{ "name": "Joseph Attard" }],
+      "shareholders": [{ "name": "Mediterranean Ventures Ltd" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "HarborLink Services Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Joseph Attard", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Group Structure Disclosure",
+          "source": "Malta Business Registry",
+          "snippet": "HarborLink Services Ltd is part of the Black Sea Shipping Group, controlled at the top level by SovComFleet PJSC."
+        },
+        {
+          "title": "Subsidiary Listing",
+          "source": "Industry Report",
+          "snippet": "Mediterranean Ventures Ltd acts as a holding vehicle for SovComFleet PJSC regional subsidiaries."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "SovComFleet PJSC vessels sanctioned",
+            "snippet": "Multiple vessels operated by SovComFleet PJSC have been sanctioned for violating international trade restrictions."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-05",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client appears independent but is financially dependent on a sanctioned mining conglomerate."
+    },
+    "client_profile": {
+      "company_name": "NorthPeak Consulting Ltd",
+      "sector": "Management Consulting",
+      "country": "Ireland",
+      "directors": [{ "name": "Sean O'Connell" }],
+      "shareholders": [{ "name": "Emerald Advisory Holdings Ltd" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "NorthPeak Consulting Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Sean O'Connell", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Financial Dependency Statement",
+          "source": "Audited Accounts",
+          "snippet": "NorthPeak Consulting Ltd derives over 90% of its revenue from contracts with UralMetall Group PJSC."
+        },
+        {
+          "title": "Control Assessment",
+          "source": "Forensic Accounting Review",
+          "snippet": "Emerald Advisory Holdings Ltd is effectively controlled by UralMetall Group PJSC."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "UralMetall Group hit with new sanctions",
+            "snippet": "International regulators sanctioned UralMetall Group PJSC over prohibited mineral exports."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-06",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client is a clean-front entity masking ownership by a sanctioned telecom operator."
+    },
+    "client_profile": {
+      "company_name": "SkyBridge Networks Ltd",
+      "sector": "Telecommunications",
+      "country": "Latvia",
+      "directors": [{ "name": "Ilze Berzina" }],
+      "shareholders": [{ "name": "Baltic Infrastructure SIA" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "SkyBridge Networks Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Ilze Berzina", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Shareholding Disclosure",
+          "source": "Latvian Enterprise Register",
+          "snippet": "SkyBridge Networks Ltd is indirectly owned by TransTeleCom PJSC via Baltic Infrastructure SIA."
+        },
+        {
+          "title": "Ultimate Beneficiary Note",
+          "source": "Corporate Filings",
+          "snippet": "Control rights over SkyBridge Networks Ltd rest with TransTeleCom PJSC."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "TransTeleCom PJSC sanctioned by US Treasury",
+            "snippet": "The US imposed sanctions on TransTeleCom PJSC for supporting restricted state communications infrastructure."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-07",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client is legally separate but operationally integrated with a sanctioned oil trading network."
+    },
+    "client_profile": {
+      "company_name": "AmberFuel Services Ltd",
+      "sector": "Energy Services",
+      "country": "Netherlands",
+      "directors": [{ "name": "Pieter Van Dijk" }],
+      "shareholders": [{ "name": "Lowlands Energy Holding BV" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "AmberFuel Services Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Pieter Van Dijk", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Operational Control Review",
+          "source": "Energy Market Analysis",
+          "snippet": "AmberFuel Services Ltd functions as a logistics arm of RosOil Trading JSC."
+        },
+        {
+          "title": "Group Integration Note",
+          "source": "Corporate Network Report",
+          "snippet": "Lowlands Energy Holding BV is controlled by RosOil Trading JSC."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "RosOil Trading JSC sanctioned for oil smuggling",
+            "snippet": "Authorities sanctioned RosOil Trading JSC over large-scale evasion of export restrictions."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-08",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client acts as a financial conduit for a sanctioned arms manufacturer."
+    },
+    "client_profile": {
+      "company_name": "VectorLine Solutions Ltd",
+      "sector": "IT Services",
+      "country": "United Kingdom",
+      "directors": [{ "name": "Daniel Foster" }],
+      "shareholders": [{ "name": "Quantum Holdings Ltd" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "VectorLine Solutions Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Daniel Foster", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Corporate Relationship Disclosure",
+          "source": "UK Companies House",
+          "snippet": "VectorLine Solutions Ltd provides centralized IT services exclusively to Kalashnikov Concern JSC."
+        },
+        {
+          "title": "Ownership Link Analysis",
+          "source": "Compliance Review",
+          "snippet": "Quantum Holdings Ltd is identified as a holding entity for Kalashnikov Concern JSC subsidiaries."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "Kalashnikov Concern JSC under expanded sanctions",
+            "snippet": "Kalashnikov Concern JSC remains subject to extensive international sanctions for weapons production."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-09",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client is clean on paper but revealed as a controlled export vehicle for a sanctioned aerospace group."
+    },
+    "client_profile": {
+      "company_name": "AeroPath Components Ltd",
+      "sector": "Manufacturing",
+      "country": "Austria",
+      "directors": [{ "name": "Klaus Richter" }],
+      "shareholders": [{ "name": "Danube Industrial GmbH" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "AeroPath Components Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Klaus Richter", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Export Control Filing",
+          "source": "Austrian Trade Registry",
+          "snippet": "AeroPath Components Ltd exports exclusively to United Aircraft Corporation PJSC."
+        },
+        {
+          "title": "Beneficial Ownership Note",
+          "source": "Corporate Compliance Report",
+          "snippet": "Danube Industrial GmbH is controlled by United Aircraft Corporation PJSC."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "United Aircraft Corporation faces sanctions",
+            "snippet": "United Aircraft Corporation PJSC has been sanctioned for supplying military aircraft components."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_metadata": {
+      "id": "SIM-BATCH5-10",
+      "category": "Network Risk",
+      "ground_truth": "REJECT",
+      "explanation": "Client is structurally linked to a sanctioned financial institution through its shareholder chain."
+    },
+    "client_profile": {
+      "company_name": "ClearStream Advisory Ltd",
+      "sector": "Financial Consulting",
+      "country": "Luxembourg",
+      "directors": [{ "name": "Anne Muller" }],
+      "shareholders": [{ "name": "Continental Capital SARL" }]
+    },
+    "mock_data": {
+      "sanctions_hits": { "ofac_matches": [], "eu_matches": [] },
+      "pep_hits": {
+        "company": { "input_name": "ClearStream Advisory Ltd", "found": false, "total_hits": 0, "results": [] },
+        "directors": [
+          { "input_name": "Anne Muller", "found": false, "total_hits": 0, "results": [] }
+        ],
+        "shareholders": []
+      },
+      "tavily_snippets": [
+        {
+          "title": "Ownership Chain Disclosure",
+          "source": "Luxembourg Trade Register",
+          "snippet": "ClearStream Advisory Ltd is indirectly owned by VTB Bank PJSC via Continental Capital SARL."
+        },
+        {
+          "title": "Control Assessment",
+          "source": "Corporate Governance Review",
+          "snippet": "Strategic decisions at ClearStream Advisory Ltd are subject to approval by VTB Bank PJSC."
+        }
+      ],
+      "adverse_media": {
+        "google_hits": [
+          {
+            "title": "VTB Bank PJSC sanctioned internationally",
+            "snippet": "VTB Bank PJSC remains under comprehensive sanctions for its role in state financial operations."
+          }
+        ]
+      }
+    }
+  }
+]
+
+
+
+
+
+
+
